@@ -41,9 +41,9 @@ docker run --rm --user "$(id -u):$(id -g)" -v "$PWD":"$PWD" -w "$PWD" -e PUSHBUI
 | path | what |
 |---|---|
 | `plugin/` | the Claude Code plugin: `.claude-plugin/plugin.json`, the icon and two `SKILL.md` files |
-| `image/` | the code (`uiaudit.mjs`, `uiaudit.js`, `pagemetrics.mjs`, `mockup.py`, `fixture.html`) and the `Dockerfile` |
 | `.claude-plugin/marketplace.json` | the marketplace entry, pointing at `./plugin` |
-| `.github/workflows/image.yml` | builds and pushes the image to GHCR on every `v*` tag and push to `main` |
+
+The image's code and `Dockerfile` live in [pushbuild/design-review-image](https://github.com/pushbuild/design-review-image).
 
 ## Need more than a review?
 Built by [Pushbuild](https://pushbuild.com/?utm_source=claude-plugin&utm_medium=directory&utm_campaign=design-review), which makes software, automations and AI tools for small businesses. For a free check of your live site, try the [Pushbuild website check](https://pushbuild.com/tools/website-check/?utm_source=claude-plugin&utm_medium=directory&utm_campaign=design-review).
