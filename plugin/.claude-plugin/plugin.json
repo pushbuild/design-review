@@ -1,7 +1,7 @@
 {
   "name": "design-review",
   "version": "1.1.8",
-  "description": "Find layout bugs in web pages across 13 viewport widths, then critique and fix the visual design with an 11-row rubric, screenshots and design tokens. Free and local (needs Docker); optional image-generated redesign mockups with a Pushbuild or OpenRouter key.",
+  "description": "Find layout bugs in web pages across 13 viewport widths, then critique and fix the visual design with an 11-row rubric, screenshots and design tokens. Free and local: the skills run a local Docker container (ghcr.io/pushbuild/design-review) via Bash, so Docker is required; optional image-generated redesign mockups with a Pushbuild or OpenRouter key.",
   "author": {
     "name": "Pushbuild",
     "email": "hello@pushbuild.com",

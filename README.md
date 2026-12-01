@@ -17,6 +17,9 @@ The review is **free and local**: no image model and no API key. It runs in one 
 - **Pushbuild key:** the screenshot and brief go to Pushbuild, which passes them to OpenRouter (`google/gemini-3-pro-image`) to generate the images. Pushbuild stores only billing metadata: the time, the key, the image count and the USD cost. It keeps no screenshots, briefs or images. See the [privacy policy](https://pushbuild.com/privacy/) and [terms](https://pushbuild.com/terms/).
 - **Your own OpenRouter key:** the screenshot and brief go straight from your machine to OpenRouter, under OpenRouter's terms. Pushbuild sees nothing.
 
+## Local code execution
+The plugin ships no MCP servers, hooks or binaries. Its skills tell Claude to run `docker run ghcr.io/pushbuild/design-review:1.1.8` through Bash, so **Docker is required**. The container reaches the network only for the optional `mockup` command, and only when `PUSHBUILD_API_KEY` or `OPENROUTER_API_KEY` is set.
+
 ## Install
 ```
 /plugin marketplace add pushbuild/design-review
