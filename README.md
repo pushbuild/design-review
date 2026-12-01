@@ -7,7 +7,7 @@ Claude Code builds pages that work but often look off: text that spills on a pho
 | `ui-audit` | **Is it broken?** It sweeps a page across 13 viewport widths (320–1920 px) and tests every element. It checks horizontal overflow, off-screen elements, clipped, overlapping, spilling or invisible text, must-see elements hidden or covered, table columns hidden in sideways scrollers, small tap targets and text on phones, and stretched images. Each finding names the element and the widths. |
 | `design-review` | **Is it good, and what are the 3–6 fixes?** It measures page length, footer length, CTA position against the fold and section padding, then takes phone, dark-mode and desktop screenshots. Claude scores an 11-row design rubric against them, applies the fixes through design tokens, and re-shoots to prove the page got better. |
 
-The review is **free and local**: no image model and no API key. It runs in one public Docker image, `ghcr.io/pushbuild/design-review` (built from the official Playwright image), and sends nothing anywhere.
+The review is **free and local**: no image model and no API key. It runs in one public Docker image, `ghcr.io/pushbuild/design-review` (built from the official Playwright image; source at [pushbuild/design-review-image](https://github.com/pushbuild/design-review-image)), and sends nothing anywhere.
 
 **Optional: redesign mockups.** When a page is clean but generic, the image's `mockup` command sends a screenshot plus the rubric findings to an image model and returns 1–3 redesign references for Claude to rebuild in code.
 - **Pushbuild mockups:** set `PUSHBUILD_API_KEY`. Keys and credit are at [pushbuild.com/apis](https://pushbuild.com/apis/app/account?utm_source=github&utm_medium=readme&utm_campaign=design-review).
